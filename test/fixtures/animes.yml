@@ -1,0 +1,29 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  mal_anime_id: 1
+  default_title: MyString
+  english_title: MyString
+  japanese_title: MyString
+  rating: 9.99
+  type: 
+  episode_count: 1
+  status: MyString
+  start_date: 2025-03-19 16:47:25
+  end_date: 2025-03-19 16:47:25
+  season: MyString
+  year: 1
+
+two:
+  mal_anime_id: 1
+  default_title: MyString
+  english_title: MyString
+  japanese_title: MyString
+  rating: 9.99
+  type: 
+  episode_count: 1
+  status: MyString
+  start_date: 2025-03-19 16:47:25
+  end_date: 2025-03-19 16:47:25
+  season: MyString
+  year: 1
